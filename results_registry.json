@@ -1,1 +1,30 @@
-
+{
+  "configuration": {
+    "id": "cand-v3_sstr-v5_input-v7",
+    "sstr_weights": [0.20, 0.25, 0.20, 0.15, 0.20],
+    "lco_folds": 5,
+    "lto_folds": 9
+  },
+  "dataset": {
+    "candidates": 748,
+    "lco_fold_1_size": 152,
+    "lto_union_size": 748
+  },
+  "track_c": {
+    "baseline_seed42": 0.8446
+  },
+  "uncertainty": {
+    "cgga_mean": 0.645,
+    "cgga_std": 0.016,
+    "tcga_mean": 0.678,
+    "tcga_std": 0.011,
+    "diff_mean": 0.033,
+    "diff_std": 0.018
+  },
+  "ablation_oof": {
+    "ramef_full_spearman": 0.7760,
+    "ramef_full_std": 0.0408,
+    "no_gate_spearman": 0.8671,
+    "no_gate_std": 0.0275
+  }
+}
